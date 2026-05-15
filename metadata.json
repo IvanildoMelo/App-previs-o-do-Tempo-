@@ -1,0 +1,6 @@
+{
+  "name": "SkyCast",
+  "description": "Um aplicativo de previsão do tempo moderno e imersivo com busca por cidade e geolocalização.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
